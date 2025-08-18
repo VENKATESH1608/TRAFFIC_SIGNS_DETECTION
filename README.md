@@ -43,10 +43,3 @@ The model is trained on a dataset of 58 classes of traffic signs and can predict
 
 ---
 
-## 💻 Usage
-
-1. Clone the repository:
-
-```bash
-git clone <repository-url>
-cd <repository-folder>
